@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "edits": {
+      "url": "http://127.0.0.1:19501/mcp"
+    },
+    "paper": {
+      "command": "/Users/hernanreyes/.paper/bin/paper",
+      "args": [
+        "mcp"
+      ]
+    },
+    "atlassian": {
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    },
+    "codegraph": {
+      "command": "codegraph",
+      "args": [
+        "serve",
+        "--mcp"
+      ],
+      "exposure": "direct"
+    }
+  }
+}

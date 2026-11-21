@@ -1,0 +1,15 @@
+{
+  "packages": [
+    "npm:pi-zentui",
+    "npm:pi-provider-kiro",
+    "npm:gentle-engram@0.8.0"
+  ],
+  "defaultProvider": "xai",
+  "defaultModel": "grok-4.7",
+  "hideThinkingBlock": true,
+  "steeringMode": "all",
+  "theme": "system",
+  "markdown": {
+    "mermaid": "streaming"
+  }
+}

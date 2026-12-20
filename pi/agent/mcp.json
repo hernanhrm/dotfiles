@@ -1,7 +1,8 @@
 {
   "mcpServers": {
     "edits": {
-      "url": "http://127.0.0.1:19501/mcp"
+      "url": "http://127.0.0.1:19501/mcp",
+      "enabled": false
     },
     "paper": {
       "command": "/Users/hernanreyes/.paper/bin/paper",
@@ -19,6 +20,10 @@
         "--mcp"
       ],
       "exposure": "direct"
+    },
+    "tablepro": {
+      "command": "/Applications/TablePro.app/Contents/MacOS/tablepro-mcp",
+      "args": []
     }
   }
 }

@@ -1,15 +1,28 @@
 {
   "packages": [
-    "npm:pi-zentui",
     "npm:pi-provider-kiro",
-    "npm:gentle-engram@0.8.0"
+    "npm:gentle-engram@0.8.0",
+    "npm:pi-tidy",
+    "npm:pi-starline",
+    "git:github.com/dmmulroy/rex-sdk",
+    "npm:pi-subagents",
+    "npm:pi-opencode-theme",
+    "npm:@tian.zuo/pi-rex"
   ],
-  "defaultProvider": "xai",
-  "defaultModel": "grok-4.7",
+  "defaultProvider": "google-ai-ultra",
+  "defaultModel": "gemini-4-neon",
   "hideThinkingBlock": true,
   "steeringMode": "all",
-  "theme": "system",
+  "theme": "opencode",
   "markdown": {
     "mermaid": "streaming"
+  },
+  "lastChangelogVersion": "1.10.0",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-tidy\",\"scope\":\"user\"}": "0.14.2",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
+  },
+  "modelThinkingLevels": {
+    "google-ai-ultra/gemini-4-neon": "medium"
   }
 }
